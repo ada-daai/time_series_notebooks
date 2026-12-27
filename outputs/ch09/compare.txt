@@ -1,0 +1,5 @@
+       Model   MAE  RMSE   MASE
+       Naive 6.839 8.632 10.485
+ARIMA(1,1,3) 6.642 8.309 10.183
+     Prophet 6.648 8.163 10.192
+Prophet marginal interval coverage 0.533

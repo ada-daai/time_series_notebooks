@@ -1,0 +1,9 @@
+datetime
+2023-10-08    16.900
+2023-10-15    17.286
+2023-10-22    13.329
+Freq: W-SUN, Name: mean, dtype: float64
+Frequency: W-SUN
+train 46 2023-10-08 2024-08-18
+validation 4 2024-08-25 2024-09-15
+test 4 2024-09-22 2024-10-13

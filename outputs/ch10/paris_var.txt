@@ -1,0 +1,2 @@
+Paris differenced VAR stable: True
+One-step temperatures from changes: [20.148 16.408]

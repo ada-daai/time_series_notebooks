@@ -1,0 +1,4 @@
+      group  features  validation_MAE
+temperature        22           1.936
+   calendar        28           1.704
+    weather       156           2.954

@@ -1,0 +1,2 @@
+Manual alpha=.3 last smoother 120.114
+Estimated alpha 1.0

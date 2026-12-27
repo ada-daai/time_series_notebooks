@@ -1,0 +1,21 @@
+temp                0
+tempmax             0
+tempmin             0
+dew                 0
+humidity            0
+precip              0
+windspeed           0
+sealevelpressure    0
+solarradiation      0
+cloudcover          0
+temp                1.000
+tempmax             0.980
+tempmin             0.965
+dew                 0.924
+solarradiation      0.659
+sealevelpressure   -0.016
+precip             -0.053
+windspeed          -0.219
+cloudcover         -0.274
+humidity           -0.566
+Name: temp, dtype: float64

@@ -1,0 +1,2 @@
+Conditional LS 0.7337 Yule-Walker 0.7337
+Exact state-space fit [0.733  1.0077]

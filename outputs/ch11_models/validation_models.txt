@@ -1,0 +1,16 @@
+                 model   MAE  RMSE
+        Ridge filtered 1.700 2.011
+                 Ridge 1.704 2.033
+        Bayesian Ridge 1.716 2.044
+           Elastic Net 1.763 2.104
+                 Lasso 1.805 2.181
+                   OLS 1.929 2.260
+         Random Forest 2.017 2.663
+               XGBoost 2.130 2.694
+                  Tree 2.164 2.768
+Hist Gradient Boosting 2.462 3.111
+              LightGBM 2.480 3.025
+              CatBoost 2.707 3.088
+                   SVR 2.802 3.466
+           Extra Trees 3.200 3.643
+Validation-selected candidate: Ridge filtered

@@ -1,0 +1,32 @@
+{
+  "execution": "sequential Python code cells; output captured, not a standalone Jupyter kernel",
+  "code_cells": 26,
+  "archive": "01-time_series_book_folder.zip",
+  "archive_sha256": "d1035a019b4b10dc08458c007270f4b73f507841ebf2f79f8ddb00d90fee5bf0",
+  "member": "time_series_book_folder/session3_and_4/paris_temperature.csv",
+  "member_sha256": "71161e1a2dc82a1737322d1cb48bcb125fee0e524e4d84787f4faa1106abe873",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.8",
+    "pmdarima": "2.1.1",
+    "scikit-learn": "1.10.0"
+  },
+  "daily": {
+    "train": 322,
+    "validation": 30,
+    "test": 30,
+    "grid_size": 16
+  },
+  "weekly": {
+    "train": 46,
+    "validation": 4,
+    "test": 4,
+    "grid_size": 9,
+    "exploratory_stl_period": 4
+  },
+  "test_status": "retrospective chronological evaluation"
+}

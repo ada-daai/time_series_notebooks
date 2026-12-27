@@ -1,0 +1,5 @@
+      group  validation_MAE
+   calendar           1.704
+temperature           1.936
+    weather           2.954
+Selected group: calendar

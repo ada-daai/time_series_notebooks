@@ -1,0 +1,17 @@
+Hanoi validation ablation: [(1.071, 'weather'), (1.152, 'calendar'), (1.158, 'temperature')]
+       model  h   MAE  RMSE
+       Naive  1 1.215 1.608
+       Naive  2 1.859 2.406
+       Naive  3 2.175 2.823
+       Naive  4 2.386 3.039
+       Naive  5 2.515 3.153
+Direct Ridge  1 1.091 1.390
+Direct Ridge  2 1.593 1.996
+Direct Ridge  3 1.797 2.230
+Direct Ridge  4 1.854 2.320
+Direct Ridge  5 1.862 2.369
+   Native RF  1 1.311 1.676
+   Native RF  2 1.652 2.099
+   Native RF  3 1.826 2.295
+   Native RF  4 1.871 2.353
+   Native RF  5 1.878 2.357

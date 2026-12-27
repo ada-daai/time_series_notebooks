@@ -1,0 +1,11 @@
+(382, 32) 2023-10-01 2024-10-16
+            temp   dew  precip              conditions                                                                       stations
+datetime                                                                                                                             
+2023-10-01  18.9  13.7   0.144  Rain, Partially cloudy  07149099999,07156099999,07146099999,07157099999,C1292,07147099999,07150099999
+2023-10-02  20.7  14.7   0.000        Partially cloudy  07149099999,07156099999,07146099999,07157099999,C1292,07147099999,07150099999
+conditions
+Rain, Partially cloudy    136
+Rain, Overcast            133
+Partially cloudy           84
+Overcast                   20
+Clear                       4

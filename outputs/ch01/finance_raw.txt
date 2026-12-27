@@ -1,0 +1,11 @@
+      Date  Price   Open   High    Low    Vol. Change %
+09/27/2024 121.40 123.97 124.03 119.26 271.01M   -2.13%
+09/26/2024 124.04 126.80 127.67 121.80 302.58M    0.43%
+09/25/2024 123.51 122.02 124.94 121.61 284.69M    2.18%
+Date         object
+Price       float64
+Open        float64
+High        float64
+Low         float64
+Vol.         object
+Change %     object

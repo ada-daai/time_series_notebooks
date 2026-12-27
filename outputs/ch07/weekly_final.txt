@@ -1,0 +1,4 @@
+             model  rmse
+             Naive 2.327
+Plain ARIMA(1,1,1) 2.983
+ Tuned STLForecast 3.215

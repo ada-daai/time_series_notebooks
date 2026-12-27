@@ -1,0 +1,11 @@
+ p  d  q  rmse  converged
+ 0  1  0 5.002       True
+ 1  1  0 5.102       True
+ 0  1  1 5.399       True
+ 1  1  1 5.430       True
+ 0  1  2 5.467       True
+ 2  1  1 5.480       True
+ 1  1  2 5.511       True
+ 2  1  0 5.593       True
+ 2  1  2 5.615       True
+Best p, q: 0 0

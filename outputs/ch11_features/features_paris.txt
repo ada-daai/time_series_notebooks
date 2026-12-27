@@ -1,0 +1,15 @@
+temperature 22
+calendar 28
+weather 156
+train 235 2023-12-26 2024-08-16
+validation 30 2024-08-17 2024-09-15
+test 30 2024-09-16 2024-10-15
+temp_lag0                22.1
+temp_lag1                23.0
+temp_mean7          24.142857
+temp_change1             -0.9
+year_sin            -0.697944
+wind_u              14.288318
+pressure_change3          6.7
+daylight_hours      14.305278
+Name: 2024-08-16 00:00:00, dtype: object

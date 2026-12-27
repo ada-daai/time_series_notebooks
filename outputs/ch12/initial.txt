@@ -1,0 +1,2 @@
+Raw one-lag validation RMSE 110.142
+Scaled 30-lag validation RMSE 7.761

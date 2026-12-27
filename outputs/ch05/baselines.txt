@@ -1,0 +1,5 @@
+             Model   MAE  RMSE  MASE
+             Naive 3.123 3.804 1.941
+             Drift 3.037 3.700 1.888
+Seasonal naive (7) 2.733 3.574 1.699
+Different task: rolling one-step naive RMSE 1.96

@@ -1,0 +1,1 @@
+Validation-only toy search: {'units': 16, 'lr': 0.005685079787865422} 7.491

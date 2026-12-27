@@ -1,0 +1,3 @@
+One lag: (1444, 1, 1) (1444, 1)
+Thirty lags: (1415, 30, 1) (1415, 1)
+First target: 3.86 last input 3.82

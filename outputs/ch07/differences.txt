@@ -1,0 +1,4 @@
+Suggested d (level): 1
+Suggested d (difference): 0
+Level: ADF=-2.274, p=0.1804
+Difference: ADF=-13.501, p=2.978e-25

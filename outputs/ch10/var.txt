@@ -1,0 +1,3 @@
+VAR stable: True
+Differenced VAR RMSE: 9.373
+Naive RMSE: 8.632

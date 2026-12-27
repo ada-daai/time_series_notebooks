@@ -1,0 +1,2 @@
+White noise sample r1: 0.087
+Random walk sample r1: 0.997

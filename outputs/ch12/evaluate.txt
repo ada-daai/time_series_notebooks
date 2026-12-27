@@ -1,0 +1,4 @@
+Rolling one-step LSTM RMSE 9.154
+Rolling one-step naive RMSE 4.101
+Fixed-origin recursive LSTM RMSE 11.832
+Fixed-origin naive RMSE 8.632

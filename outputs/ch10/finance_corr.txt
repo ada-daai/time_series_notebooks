@@ -1,0 +1,6 @@
+Price     1.000
+Open      0.999
+High      1.000
+Low       1.000
+Vol      -0.045
+Change    0.037

@@ -1,0 +1,9 @@
+Same-day versus next-day correlation:
+                   same   next
+temp              1.000  0.940
+dew               0.924  0.859
+humidity         -0.566 -0.557
+windspeed        -0.219 -0.281
+sealevelpressure -0.016  0.037
+cloudcover       -0.274 -0.298
+solarradiation    0.659  0.668

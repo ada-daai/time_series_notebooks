@@ -1,0 +1,3 @@
+HPG.csv (1308, 7) columns: ['Date', 'Price', 'Open', 'High', 'Low', 'Vol.', 'Change %']
+SP500.csv (1193, 7) columns: ['Date', 'Price', 'Open', 'High', 'Low', 'Vol.', 'Change %']
+Do not compare levels across securities or infer currency/adjustment without metadata.

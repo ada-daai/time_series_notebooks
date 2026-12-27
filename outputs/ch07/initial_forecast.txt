@@ -1,0 +1,8 @@
+Root Mean Squared Error: 3.960
+R2 Score: -0.644
+2024-08-18    20.285
+2024-08-19    20.341
+2024-08-20    20.327
+2024-08-21    20.331
+2024-08-22    20.329
+Freq: D, Name: predicted_mean, dtype: float64

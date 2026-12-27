@@ -1,0 +1,3 @@
+         Model   MAE  RMSE  MASE
+         Naive 1.570  1.96 0.976
+Ridge filtered 1.663  1.96 1.034

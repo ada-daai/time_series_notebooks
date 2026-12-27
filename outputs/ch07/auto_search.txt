@@ -1,0 +1,43 @@
+Performing stepwise search to minimize aic
+ ARIMA(0,1,0)(0,0,0)[0]             : AIC=1380.625, Time=0.01 sec
+ ARIMA(1,1,0)(0,0,0)[0]             : AIC=1378.658, Time=0.01 sec
+ ARIMA(0,1,1)(0,0,0)[0]             : AIC=1376.820, Time=0.02 sec
+ ARIMA(1,1,1)(0,0,0)[0]             : AIC=1377.251, Time=0.03 sec
+ ARIMA(0,1,2)(0,0,0)[0]             : AIC=1370.599, Time=0.02 sec
+ ARIMA(1,1,2)(0,0,0)[0]             : AIC=1352.487, Time=0.06 sec
+ ARIMA(2,1,2)(0,0,0)[0]             : AIC=1353.335, Time=0.05 sec
+ ARIMA(1,1,3)(0,0,0)[0]             : AIC=1352.426, Time=0.05 sec
+ ARIMA(0,1,3)(0,0,0)[0]             : AIC=1355.171, Time=0.13 sec
+ ARIMA(2,1,3)(0,0,0)[0]             : AIC=1354.376, Time=0.07 sec
+ ARIMA(1,1,3)(0,0,0)[0] intercept   : AIC=1354.236, Time=0.10 sec
+
+Best model:  ARIMA(1,1,3)(0,0,0)[0]          
+Total fit time: 0.550 seconds
+Selected order: (1, 1, 3)
+Converged: True
+                               SARIMAX Results                                
+==============================================================================
+Dep. Variable:                      y   No. Observations:                  322
+Model:               SARIMAX(1, 1, 3)   Log Likelihood                -671.213
+Date:                Sat, 26 Dec 2026   AIC                           1352.426
+Time:                        19:03:34   BIC                           1371.283
+Sample:                    10-01-2023   HQIC                          1359.955
+                         - 08-17-2024                                         
+Covariance Type:                  opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+ar.L1          0.4927      0.141      3.502      0.000       0.217       0.768
+ma.L1         -0.4355      0.143     -3.035      0.002      -0.717      -0.154
+ma.L2         -0.2423      0.058     -4.195      0.000      -0.356      -0.129
+ma.L3         -0.1347      0.085     -1.586      0.113      -0.301       0.032
+sigma2         3.8291      0.290     13.202      0.000       3.261       4.398
+===================================================================================
+Ljung-Box (L1) (Q):                   0.00   Jarque-Bera (JB):                 2.97
+Prob(Q):                              0.96   Prob(JB):                         0.23
+Heteroskedasticity (H):               0.79   Skew:                            -0.13
+Prob(H) (two-sided):                  0.22   Kurtosis:                         3.39
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).

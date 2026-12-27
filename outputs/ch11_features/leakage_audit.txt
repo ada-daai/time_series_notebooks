@@ -1,0 +1,2 @@
+PASS: future perturbations leave past features unchanged.
+PASS: training and validation labels are available at next split.

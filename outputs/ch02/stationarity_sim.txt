@@ -1,0 +1,2 @@
+Random walk ensemble variances at t=1,50,200: [  0.94  51.98 198.76]
+Random-phase means/variance/covariance: -0.001 0.492 0.376

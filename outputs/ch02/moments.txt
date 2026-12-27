@@ -1,0 +1,6 @@
+        temp    dew  windspeed
+mean  13.279  8.784     18.496
+std    5.820  4.780      6.070
+Pearson -0.084 Spearman -0.018
+Pearson 0.053 Spearman 0.037
+Pearson -0.195 Spearman -0.235

@@ -1,0 +1,2 @@
+    lb_stat  lb_pvalue
+14  30.5664     0.0023

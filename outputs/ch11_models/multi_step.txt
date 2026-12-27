@@ -1,0 +1,21 @@
+              model  h   MAE  RMSE
+              Naive  1 1.638 2.035
+              Naive  2 2.588 3.084
+              Naive  3 3.242 3.726
+              Naive  4 3.519 3.867
+              Naive  5 3.415 3.914
+       Direct Ridge  1 1.651 1.942
+       Direct Ridge  2 2.286 2.730
+       Direct Ridge  3 2.596 3.143
+       Direct Ridge  4 2.994 3.381
+       Direct Ridge  5 3.319 3.766
+          Native RF  1 2.164 2.597
+          Native RF  2 2.530 3.033
+          Native RF  3 2.650 3.246
+          Native RF  4 2.837 3.324
+          Native RF  5 3.033 3.688
+Recursive lag Ridge  1 1.695 1.996
+Recursive lag Ridge  2 2.393 2.909
+Recursive lag Ridge  3 2.928 3.394
+Recursive lag Ridge  4 3.075 3.464
+Recursive lag Ridge  5 3.131 3.525

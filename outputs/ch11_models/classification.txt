@@ -1,0 +1,5 @@
+Test prevalence: 0.108
+PR-AUC (average precision): 0.176
+Brier: 0.094
+Precision/recall: 0.333 0.04
+Unknown/no observed opportunity was excluded, not labeled 0.

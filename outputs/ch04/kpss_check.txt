@@ -1,0 +1,2 @@
+Paris level KPSS stat 1.7 table p 0.01
+Paris difference KPSS stat 0.203 table p 0.1

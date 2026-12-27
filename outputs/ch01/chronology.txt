@@ -1,0 +1,9 @@
+Paris frequency: D Missing temp: 0
+Stock intervals:
+Date
+1 days    1134
+3 days     257
+4 days      42
+2 days      11
+Missing after removing one day: 1
+A daily calendar is not a trading calendar; do not fill weekends.

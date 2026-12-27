@@ -1,0 +1,3 @@
+Converged: False
+Warnings: 4
+RMSE (diagnostic, not eligible if fit fails): 23.362

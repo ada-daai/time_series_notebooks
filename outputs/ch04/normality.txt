@@ -1,0 +1,2 @@
+Shapiro normal ShapiroResult(statistic=np.float64(0.98882620116767), pvalue=np.float64(0.048428284553305445))
+Shapiro heavy tail ShapiroResult(statistic=np.float64(0.8708870465314177), pvalue=np.float64(9.474947425270363e-14))

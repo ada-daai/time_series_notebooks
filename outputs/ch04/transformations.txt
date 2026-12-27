@@ -1,0 +1,2 @@
+Paris first-difference std: 2.075
+Paris second-difference std: 2.768

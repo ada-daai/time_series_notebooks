@@ -1,0 +1,4 @@
+Walk ADF -1.743 p 0.408945 ndiffs 1
+Walk diff ADF -21.084 p 0.0 ndiffs 0
+Paris level ADF -2.274 p 0.180447 ndiffs 1
+Paris diff ADF -13.501 p 0.0 ndiffs 0

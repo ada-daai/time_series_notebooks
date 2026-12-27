@@ -1,0 +1,5 @@
+ma.L1      0.1551
+ma.S.L7    0.0239
+sigma2     4.2130
+dtype: float64
+Validation RMSE: 3.895

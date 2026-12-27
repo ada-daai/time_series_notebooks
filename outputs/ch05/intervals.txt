@@ -1,0 +1,2 @@
+Pointwise coverage: 1.0
+Mean width: 34.516

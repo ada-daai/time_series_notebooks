@@ -1,0 +1,8 @@
+         Model    MAE   RMSE   MASE
+         Naive  6.839  8.632 10.485
+         ARIMA  6.642  8.309 10.183
+       Prophet  6.648  8.163 10.192
+      VAR diff  7.644  9.373 11.718
+     Lag Ridge  9.009 10.112 13.811
+        Lag RF  7.828 10.127 12.001
+LSTM recursive 10.473 11.832 16.056

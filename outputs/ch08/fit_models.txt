@@ -1,0 +1,14 @@
+SES converged: True
+Holt converged: True
+Damped Holt converged: True
+HW add 52 converged: True
+HW mul 52 converged: True
+STL model converged: True
+       Model    MAE   RMSE  MASE
+       Naive  9.180 10.672 7.200
+         SES  9.180 10.672 7.200
+        Holt 12.706 13.297 9.965
+ Damped Holt 12.431 13.072 9.749
+   HW add 52 10.526 11.535 8.256
+   HW mul 52  8.576 10.125 6.726
+STL-ARIMA 52  8.354  9.291 6.552
